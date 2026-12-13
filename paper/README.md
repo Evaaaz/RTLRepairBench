@@ -1,9 +1,12 @@
 # Camera-ready paper source
 
-This directory contains the source and PDF of the camera-ready paper:
+This directory contains the source and PDF of the camera-ready paper, along with
+the submitted workshop poster (`poster.pdf`):
 
 > Yeyin (Eva) Zhu and Rishabh Ranawat. *What Do RTL Repair Benchmarks Actually
 > Measure?* NeurIPS 2026 Workshop on AI for Chip Design.
+> ([arXiv:2610.28595](https://arxiv.org/abs/2610.28595),
+> [OpenReview](https://openreview.net/forum?id=Qemvbzkv4n))
 
 `paper.tex` is the source of truth and `paper.pdf` is its camera-ready build.
 The anonymous submission, with its NeurIPS checklist, is the version reviewed on
