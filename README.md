@@ -2,10 +2,12 @@
 
 Code, data, and evidence for *What Do RTL Repair Benchmarks Actually Measure?*
 by Yeyin (Eva) Zhu and Rishabh Ranawat (NeurIPS 2026 Workshop on AI for Chip
-Design; [OpenReview](https://openreview.net/forum?id=Qemvbzkv4n)). It contains
-the camera-ready paper, RTLRepairBench, the RTLRepairDataset training file, the
-canonical data-generation and verification code, sanitized aggregate evidence,
-and an allowlisted exporter.
+Design; [arXiv](https://arxiv.org/abs/2610.28595) |
+[OpenReview](https://openreview.net/forum?id=Qemvbzkv4n) |
+[Poster (PDF)](paper/poster.pdf)). It contains
+the camera-ready paper, workshop poster, RTLRepairBench, the RTLRepairDataset
+training file, the canonical data-generation and verification code, sanitized
+aggregate evidence, and an allowlisted exporter.
 
 The central idea is simple: a Verilog module that compiles is not necessarily
 functionally correct. RTLRepair therefore separates two bug classes:
@@ -45,7 +47,7 @@ Poppler's `pdftotext`/`pdftoppm` tools.
 ## Repository map
 
 ```text
-paper/                    camera-ready paper.tex/PDF, style, and figures
+paper/                    camera-ready paper.tex/PDF, workshop poster.pdf, style, and figures
 code/
   datagen/                canonical mutation, tool-gating, and decontamination pipeline
   benchmarks/             RepairBench, formal verifier, statistics, and providers
@@ -170,10 +172,13 @@ versions, declared licenses, and unresolved boundaries are listed in
 
 ```bibtex
 @inproceedings{zhu2026rtlrepair,
-  title     = {What Do {RTL} Repair Benchmarks Actually Measure?},
-  author    = {Zhu, Yeyin and Ranawat, Rishabh},
-  booktitle = {NeurIPS 2026 Workshop on AI for Chip Design},
-  year      = {2026},
-  url       = {https://openreview.net/forum?id=Qemvbzkv4n}
+  title         = {What Do {RTL} Repair Benchmarks Actually Measure?},
+  author        = {Zhu, Yeyin and Ranawat, Rishabh},
+  booktitle     = {NeurIPS 2026 Workshop on AI for Chip Design},
+  year          = {2026},
+  eprint        = {2610.28595},
+  archivePrefix = {arXiv},
+  primaryClass  = {cs.AI},
+  url           = {https://arxiv.org/abs/2610.28595}
 }
 ```
